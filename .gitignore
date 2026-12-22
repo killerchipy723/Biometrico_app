@@ -1,0 +1,26 @@
+# Entornos virtuales y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+*.spec
+venv/
+.venv/
+env/
+
+# Reportes generados y archivos temporales
+reportes/
+*.xlsx
+*.txt
+
+# Configuración local / secretos (si separás credenciales)
+.env
+config_local.py
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
