@@ -92,4 +92,4 @@ def get_history():
     rows = cursor.fetchall()
     cursor.close()
     conn.close()
-    return rows
+    return rows 
